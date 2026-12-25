@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d1016">
+<title>Cinq Beautés, institut à Veigné</title>
+<meta name="description" content="Visage, regard, mains, corps, épilation : les soins et les tarifs de l'institut Cinq Beautés à Veigné.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--encre:#1d1016;--vin:#7c0a3c;--rose:#f7dde4;--trait:#dccdd2;--gris:#66555c;
+--titre:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;--texte:Jost,Futura,"Century Gothic",system-ui,sans-serif;--bord:max(5vw,21px);--or:minmax(0,1fr) minmax(0,1.618fr);--ro:minmax(0,1.618fr) minmax(0,1fr)}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:89px;-webkit-text-size-adjust:100%}
+body{background:#fff;color:var(--encre);font:400 18px/1.55 var(--texte);overflow-x:clip}
+a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}ul{list-style:none;padding:0}[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--vin);outline-offset:4px}
+h1,h2,h3,blockquote,strong,.soins b,.avis b,.tot,.volets span,.pour,footer span{font-variation-settings:"opsz" 28}
+h1,h2,h3{font-family:var(--titre);font-weight:400;line-height:1.04;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(44px,5.6vw,72px)}
+em{font-style:italic}
+.bande{padding:clamp(89px,11vw,144px) var(--bord)}.in{max-width:1240px;margin:auto}
+.chapo{max-width:44ch;margin-top:21px;color:var(--gris)}
+.note{background:var(--encre);color:#fff;font-size:14px;text-align:center;padding:8px 13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:55px;padding:0 34px;border:1px solid var(--encre);border-radius:99px;background:var(--encre);color:#fff;font-size:18px;font-weight:500;text-decoration:none;text-align:center;transition:background .3s,color .3s}
+.btn:hover{background:var(--vin);border-color:var(--vin)}
+.btn.sec{background:none;color:var(--encre)}.btn.sec:hover{background:var(--encre);color:#fff;border-color:var(--encre)}
+.act{display:flex;flex-wrap:wrap;gap:13px;margin-top:34px}
+
+.haut{--haut:var(--encre);--logo:brightness(0);position:sticky;top:0;z-index:5;background:#fff;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:21px;padding:8px var(--bord)}
+.haut img{display:block;font:italic 400 26px/50px var(--titre)}.haut .logo{text-decoration:none}
+.haut nav{display:flex;gap:34px}.haut nav a{font-size:17px;text-decoration:none;padding:13px 0}
+.haut nav a:hover{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:1px}
+.haut .res{justify-self:end;min-height:46px;padding:0 21px}
+
+/* Cadre photo : l'image couvre toujours, centrée sur un point choisi */
+.ph{position:relative;overflow:hidden;container-type:size;background:var(--rose)}
+.ph img{position:absolute;left:50%;top:50%;max-width:none;height:auto}
+.portrait img{width:max(131cqw,108cqh);transform:translate(-54%,-42%)}
+.q1 img{width:max(214cqw,322cqh);transform:translate(-25%,-25%)}.q2 img{width:max(214cqw,322cqh);transform:translate(-75%,-25%)}
+.m img,.c img,.e img,.oc img,.cinq img{inset:0;width:100%;height:100%;object-fit:cover}
+.m img{object-position:42% 88%}.e img{object-position:44% 50%}.oc img{object-position:50% 18%}.cinq img{object-position:58% 60%}
+
+.hero{position:relative;height:calc(100svh - 35px);min-height:600px;max-height:940px;margin-top:-67px;background:#fff}
+.hero .ph{position:absolute;inset:0;background:#eba7b1}
+.hero .ph img{left:auto;right:0;top:38.2%;width:max(82cqw,96cqh);transform:translate(8%,-38.2%);-webkit-mask:linear-gradient(90deg,transparent 17%,#000 32%);mask:linear-gradient(90deg,transparent 17%,#000 32%);animation:zoom 2.8s cubic-bezier(.2,.7,.2,1) backwards,derive 13s 2.8s ease-in-out infinite alternate;transform-origin:62% 40%}
+.hero .txt{position:absolute;left:var(--bord);bottom:clamp(34px,8vh,89px);z-index:1}
+.hero h1{font-size:clamp(96px,13.4vw,200px);line-height:.84;margin-left:-.05em}
+.hero h1 span{display:block}.hero h1 i{display:block;font-style:inherit;animation:leve 1.2s .1s cubic-bezier(.2,.8,.2,1) backwards}.hero h1 span+span i{animation-delay:.25s}
+.hero p{max-width:32ch;margin:34px 0 0;font-size:20px}.preuve{font-size:17px!important;margin-top:21px!important}
+@keyframes leve{from{transform:translateY(34%);opacity:0}}
+@keyframes zoom{from{scale:1.12}}
+@keyframes derive{to{scale:1.08}}
+html:not(.js) .soins li::after{content:attr(data-m) " min, " attr(data-p) " €";margin-left:auto;white-space:nowrap}html:not(.js) .soins li[data-t]::after{content:attr(data-t)}html:not(.js) .soins li[data-t][data-p]::after{content:attr(data-t) ", " attr(data-p) " €"}
+.boucle{overflow:hidden;padding:89px 0 0;color:var(--vin)}.boucle div{display:flex;width:max-content;animation:defile 34s linear infinite}
+.boucle span{font:italic 400 clamp(55px,8vw,89px)/1.2 var(--titre);font-variation-settings:"opsz" 28;padding-right:55px;white-space:nowrap}
+@keyframes defile{to{transform:translateX(-50%)}}
+@property --x{syntax:"<percentage>";inherits:true;initial-value:50%}
+@keyframes balance{from{--x:34%}to{--x:66%}}.ba:not(.touche){animation:balance 3.4s ease-in-out infinite alternate}
+.volets a.on img{animation:derive 8s ease-in-out infinite alternate}
+.carte::after{content:"";position:absolute;inset:-21% auto -21% 0;width:21%;background:linear-gradient(90deg,transparent,rgb(255 255 255/.55),transparent);transform:translateX(-160%) rotate(13deg);animation:reflet 5.5s ease-in-out infinite}
+@keyframes reflet{55%,to{transform:translateX(620%) rotate(13deg)}}
+@keyframes replie{from{clip-path:inset(0)}to{clip-path:inset(0 21px 89px round 55px)}}
+
+.volets{display:flex;height:clamp(360px,44vw,560px);gap:8px;margin-top:55px}
+.volets a{overflow:hidden;border-radius:34px;flex:1 1 0;position:relative;color:#fff;text-decoration:none;transition:flex-grow .8s cubic-bezier(.3,.8,.2,1)}
+.volets a.on{flex-grow:2.618}.volets a:hover:not(.on){flex-grow:1.618}
+.volets .ph{position:absolute;inset:0;border-radius:34px}.volets .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgb(29 16 22/.78))}
+.volets span{position:absolute;left:21px;bottom:17px;right:8px;font:400 clamp(24px,2.5vw,34px)/1.05 var(--titre)}
+.volets a.on span{font-style:italic}
+.univers article{display:grid;grid-template-columns:var(--or);gap:0 89px;padding-top:55px}
+.js .univers article:not(.on){display:none}.js .univers article.on{animation:vient .6s both}
+@keyframes vient{from{opacity:.2;transform:translateY(21px)}}
+.univers h3{font-size:clamp(34px,4vw,55px);font-style:italic}
+.soins li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:0 21px;min-height:72px;padding:8px 0;border-bottom:1px solid var(--trait)}
+.soins .n{font-size:19px;line-height:1.25}.soins small{display:block;font-size:16px;color:var(--gris);margin-top:2px}
+.soins b{font:400 24px var(--titre);white-space:nowrap}
+.plus{width:46px;height:46px;border:1px solid var(--encre);border-radius:50%;background:none;position:relative;transition:background .3s}
+.plus::before,.plus::after{content:"";position:absolute;left:15px;top:21.5px;width:14px;height:1px;background:var(--encre);transition:transform .35s,background .3s}
+.plus::after{transform:rotate(90deg)}.plus:hover{background:var(--rose)}
+.plus[aria-pressed=true]{background:var(--vin);border-color:var(--vin)}.plus[aria-pressed=true]::before,.plus[aria-pressed=true]::after{background:#fff}.plus[aria-pressed=true]::after{transform:rotate(180deg)}
+.fin{font-size:16px;color:var(--gris);margin-top:21px}
+
+#resultat{background:var(--rose)}
+.deux{display:grid;grid-template-columns:var(--or);gap:55px 89px;align-items:center}.deux.inv{grid-template-columns:var(--ro)}
+.ba{position:relative;aspect-ratio:1/1.12;overflow:hidden;border-radius:34px;container-type:size;width:100%;max-width:610px;justify-self:end}
+.ba div{position:absolute;inset:0;overflow:hidden}.ba img{position:absolute;left:50%;top:50%;width:224cqw;max-width:none;height:auto;transform:translate(-23.7%,-53%);pointer-events:none}
+.ba .ap{clip-path:inset(0 0 0 var(--x))}.ba .ap img{transform:translate(-76.4%,-53%)}.ba{touch-action:pan-y;cursor:ew-resize;-webkit-user-select:none;user-select:none}
+.ba::after{content:"";position:absolute;top:0;bottom:0;left:var(--x);width:1px;background:#fff}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none;z-index:2;margin:0}
+.ba b{position:absolute;z-index:1;top:50%;left:var(--x);width:55px;height:55px;margin:-27px;border-radius:50%;background:#fff;pointer-events:none}
+.ba b::before,.ba b::after{content:"";position:absolute;top:22px;width:10px;height:10px;border:solid var(--encre);border-width:0 0 1px 1px;transform:rotate(45deg);left:15px}.ba b::after{left:auto;right:15px;transform:rotate(225deg)}
+.ba input:focus-visible+b{outline:3px solid var(--vin)}
+.ba span{position:absolute;bottom:17px;z-index:1;background:#fff;border-radius:99px;padding:5px 21px;font-size:16px;pointer-events:none}.ba .g{left:17px}.ba .d{right:17px}
+
+#trouver:not(.liste) .res,#trouver.liste form,#t-suite[hidden]{display:none}#t-suite{position:sticky;bottom:13px;z-index:1;width:100%;margin-top:34px}#t-suite:disabled{opacity:.6}#trouver .act{margin-top:13px}#trouver fieldset{margin-top:21px}#trouver .choix span{padding:0 13px}
+fieldset{border:0;padding:0;margin-top:34px}legend{padding:0 0 13px;font-weight:500}
+.choix{display:flex;flex-wrap:wrap;gap:8px}.choix label{position:relative;display:flex}
+.choix input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;margin:0}
+.choix span{display:flex;align-items:center;min-height:46px;padding:0 21px;border:1px solid var(--trait);border-radius:99px;transition:background .25s,color .25s}
+.choix input:checked+span{background:var(--encre);border-color:var(--encre);color:#fff}.choix input:focus-visible+span{outline:2px solid var(--vin);outline-offset:3px}
+.res>p{font:italic 400 clamp(27px,3vw,34px)/1.1 var(--titre);padding-bottom:13px;border-bottom:1px solid var(--encre)}
+
+#offrir{background:var(--vin);color:#fff}
+.carte{position:relative;overflow:hidden;border-radius:34px;aspect-ratio:1.618;background:#fff;color:var(--encre);display:grid;grid-template-columns:1.618fr 1fr;box-shadow:0 34px 55px -21px rgb(0 0 0/.5)}
+.carte .c-txt{padding:9% 8%;display:flex;flex-direction:column;justify-content:space-between}
+.carte strong{font:400 clamp(44px,6.4vw,89px)/1 var(--titre)}.carte .pour{font:italic 400 clamp(21px,2.4vw,30px)/1.1 var(--titre);overflow-wrap:anywhere}.carte .de{font-size:clamp(14px,1.3vw,17px);line-height:1.35;overflow-wrap:anywhere}
+.champs{display:grid;gap:21px;margin-top:34px}.champs label.t{display:grid;gap:5px;font-weight:500}
+.champs input:not([type=radio]){width:100%;min-height:52px;border:0;border-bottom:1px solid #fff;border-radius:0;background:none;font-size:20px;color:#fff;padding:0}
+.champs input:not([type=radio]):focus{outline:0;border-bottom-width:3px}
+.champs .btn{background:#fff;color:var(--encre);border-color:#fff;margin-top:8px}.champs .btn:hover{background:var(--encre);color:#fff;border-color:var(--encre)}
+
+blockquote{font:400 clamp(34px,4.4vw,61px)/1.1 var(--titre);letter-spacing:-.01em;text-wrap:balance}
+cite{display:block;font:400 18px/1.4 var(--texte);letter-spacing:0;margin-top:21px;color:var(--gris)}
+.oc{aspect-ratio:1/1.3;border-radius:34px}.avis{display:flex;align-items:baseline;gap:21px;border-top:1px solid var(--trait);margin-top:55px;padding-top:34px;max-width:46ch}
+.avis b{flex:none;font:400 72px/.8 var(--titre)}
+.soins b,.avis b,.panier strong{font-variation-settings:"opsz" 14}
+#venir{border-top:1px solid var(--trait)}
+.etat{border-radius:99px;display:inline-block;margin-top:21px;padding:8px 21px;background:var(--rose)}
+dl div{display:flex;justify-content:space-between;gap:13px;padding:21px 0;border-bottom:1px solid var(--trait)}dd{margin:0;text-align:right}dd a{display:inline-block;padding:13px 0;margin:-13px 0}
+footer{background:var(--encre);color:#fff;padding:55px var(--bord) 144px;display:flex;flex-wrap:wrap;gap:8px 34px;align-items:center}footer a{padding:13px 0}footer span{margin-right:auto;font:italic 400 27px var(--titre)}
+
+.panier{position:fixed;z-index:6;left:0;right:0;bottom:0;display:flex;align-items:center;gap:21px;padding:13px var(--bord) max(13px,env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--encre);animation:monte .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes monte{from{transform:translateY(100%)}}
+.panier p{margin-right:auto;line-height:1.2;font-size:16px}.panier strong{display:block;font:400 30px/1.05 var(--titre)}
+dialog{border:0;padding:34px 21px max(21px,env(safe-area-inset-bottom));width:min(100%,610px);max-width:none;max-height:88dvh;overflow:auto;margin:auto auto 0;border-radius:34px 34px 0 0;background:#fff;color:var(--encre)}
+dialog[open]{animation:monte .5s cubic-bezier(.2,.8,.2,1)}dialog::backdrop{background:rgb(29 16 22/.6)}
+dialog h2{font-size:44px;font-style:italic;margin-bottom:13px}dialog .tot{display:flex;justify-content:space-between;font:400 30px var(--titre);padding:21px 0 5px}dialog .act{display:grid;margin-top:21px}
+
+@supports(animation-timeline:view()){
+ .hero .ph{animation:replie linear both;animation-timeline:scroll();animation-range:0 55vh}
+ .hero .txt{animation:efface linear both;animation-timeline:scroll();animation-range:8vh 42vh}
+ .haut{animation:blanc linear both;animation-timeline:scroll();animation-range:76vh 92vh}
+ .haut img{animation:logo linear both;animation-timeline:scroll();animation-range:76vh 92vh}
+ .volets .ph,.oc,.carte{animation:entre linear both;animation-timeline:view();animation-range:entry 0% entry 80%}
+ .carte{animation-name:pose}
+ .oc img{animation:glisse linear both;animation-timeline:view()}
+ .bande h2,blockquote{animation:arrive linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+}
+@keyframes efface{to{opacity:0;transform:translateY(-34px)}}
+@keyframes blanc{from{background:rgb(255 255 255/0);color:var(--haut)}to{background:#fff;color:var(--encre)}}
+@keyframes logo{from{filter:var(--logo)}to{filter:none}}
+@keyframes entre{from{clip-path:inset(21% 5% 0 round 55px)}to{clip-path:inset(0 round 28px)}}
+@keyframes pose{from{transform:translateY(89px) rotate(-5deg)}}
+@keyframes glisse{from{scale:1.18}to{scale:1}}
+@keyframes arrive{from{transform:translateY(34px);opacity:.2}}
+@media(min-width:900px){dialog{margin:auto;border-radius:34px}}
+@media(max-width:900px){
+ .haut{grid-template-columns:auto 1fr}.haut nav{display:none}
+ .haut{--haut:#fff;--logo:brightness(0) invert(1)}
+ .hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(rgb(29 16 22/.5),transparent 21%,transparent 42%,rgb(29 16 22/.88) 86%)}
+ .hero .ph img{right:auto;left:50%;top:50%;width:max(144cqw,108cqh);height:auto;-webkit-mask:none;mask:none;transform:translate(-56%,-46%);transform-origin:50% 40%}
+ .hero .txt{right:var(--bord);bottom:21px;color:#fff}.hero h1{font-size:min(25vw,132px)}.hero p{margin-top:21px;max-width:none;font-size:18px}.hero .act{margin-top:21px}
+ .hero .btn{flex:1;background:#fff;color:var(--encre);border-color:#fff}
+ .volets{height:377px;gap:5px;margin-inline:calc(8px - var(--bord));margin-top:34px}.volets .ph{border-radius:21px}.volets a.on{flex-grow:5}.volets a:hover:not(.on){flex-grow:1}
+ .volets span{left:14px;bottom:14px}.volets a:not(.on) span{writing-mode:vertical-rl;transform:rotate(180deg);left:50%;right:auto;translate:-50% 0;font-size:23px;white-space:nowrap}
+ .univers article,.deux,.deux.inv{grid-template-columns:minmax(0,1fr);gap:34px}.univers article{gap:8px;padding-top:34px}
+ .ba{justify-self:stretch;max-width:none}.act .btn{flex:1 1 auto}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after,::backdrop{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>document.documentElement.className='js'</script>
+<style>html:not(.js) .avec-js{display:none}</style>
+</head>
+<body>
+<p class="note">Proposition d'Éclat Social pour le nouveau site de Cinq Beautés</p>
+<header class="haut">
+  <nav aria-label="Menu"><a href="#soins">Soins</a><a href="#resultat">Résultats</a><a class="avec-js" href="#offrir">Offrir</a><a href="#institut">L'institut</a></nav>
+  <a class="logo" href="#haut"><img src="img/logo.svg" alt="Cinq Beautés" width="165" height="50"></a>
+  <a class="btn res" data-q href="https://www.planity.com/cinq-beautes-37250-veigne">Réserver</a>
+</header>
+<main id="haut">
+<section class="hero">
+  <div class="txt"><h1><span><i>Cinq</i></span> <span><i>Beautés</i></span></h1>
+    <p>Institut de beauté à Veigné. Visage, regard, mains, corps et épilation.</p>
+    <div class="act"><a class="btn" href="#soins">Composer ma visite</a></div>
+    <p class="preuve">4,9 sur 5, d'après 123 avis Planity</p></div>
+  <div class="ph portrait"><img src="img/brand-portrait-2026-1920.webp" alt="Portrait d'une femme au teint lumineux sur fond rose" fetchpriority="high"></div>
+</section>
+
+<div class="boucle" aria-hidden="true"><div><span>Visage</span><span>Regard</span><span>Mains et pieds</span><span>Corps</span><span>Épilation</span><span>Visage</span><span>Regard</span><span>Mains et pieds</span><span>Corps</span><span>Épilation</span><span>Visage</span><span>Regard</span><span>Mains et pieds</span><span>Corps</span><span>Épilation</span><span>Visage</span><span>Regard</span><span>Mains et pieds</span><span>Corps</span><span>Épilation</span></div></div>
+
+<section id="soins" class="bande"><div class="in">
+  <h2>Composez <em>votre visite</em></h2>
+  <p class="chapo avec-js">Choisissez un univers, ajoutez les soins qui vous plaisent : la durée et le prix se calculent tout seuls.</p>
+  <nav class="volets" aria-label="Univers de soins"><a href="#visage"><div class="ph q1"><img src="img/soins-1200.webp" alt=""></div><span>Visage</span></a><a href="#regard"><div class="ph q2"><img src="img/soins-1200.webp" alt=""></div><span>Regard</span></a><a href="#mains"><div class="ph m"><img src="img/manucure-details-828.webp" alt=""></div><span>Mains et pieds</span></a><a href="#corps"><div class="ph c"><img src="img/aquabike-828.webp" alt=""></div><span>Corps</span></a><a href="#epilation"><div class="ph e"><img src="img/laser-chic-2026-1200.webp" alt=""></div><span>Épilation</span></a></nav>
+    <div class="univers">
+    <article id="visage"><h3>Visage</h3><ul class="soins">
+      <li data-m="25" data-p="50">Dream Lift</li><li data-m="30" data-p="75">Face Lift</li><li data-m="30" data-p="90">Hollywood Carbon Peel</li></ul></article>
+    <article id="regard"><h3>Regard</h3><ul class="soins">
+      <li data-m="60" data-p="65">Rehaussement de cils</li><li data-m="45" data-p="60">Browlift</li><li data-m="90" data-p="79">Extension cil à cil</li><li data-m="90" data-p="89">Volume hybride</li><li data-m="60" data-p="300">Microblading</li><li data-m="15" data-p="100">Speed détatouage sourcils</li></ul></article>
+    <article id="mains"><h3>Mains et pieds</h3><ul class="soins">
+      <li data-m="20" data-p="20">Manucure express sans vernis</li><li data-m="45" data-p="45">Manucure russe et semi-permanent</li><li data-m="75" data-p="60">Pose américaine</li><li data-m="30" data-p="50">Calluspeeling</li></ul></article>
+    <article id="corps"><h3>Corps</h3><ul class="soins">
+      <li data-m="60" data-p="60">Bilan LPG</li><li data-m="30" data-p="39">Aquabike hydromassant</li><li data-m="60" data-p="89">Aquabike et LPG</li><li data-m="30" data-p="75">Lipocavitation et radiofréquence</li><li data-t="6 séances" data-p="360">Forfait LPG</li><li data-m="15" data-p="80">Carbon Peel aisselles</li><li data-m="15" data-p="15">Bronzage UV, 15 minutes</li><li data-m="30" data-p="30">Bronzage UV, 30 minutes</li></ul></article>
+    <article id="epilation"><h3>Épilation</h3><ul class="soins">
+      <li data-m="15" data-p="13">Sourcils à la cire</li><li data-m="20" data-p="35">Visage complet à la cire</li><li data-m="45" data-p="29">Jambes complètes à la cire</li><li data-m="30" data-p="32">Maillot intégral à la cire</li><li data-t="sur diagnostic">Laser corps</li><li data-t="sur diagnostic">Électrolyse visage et corps</li></ul></article>
+  </div>
+  <p class="fin">Tarifs relevés sur 5beautes.fr le 25 décembre 2026.</p>
+</div></section>
+
+<section id="resultat" class="bande"><div class="in deux">
+  <div><h2>Avant, <em>après</em></h2><p class="chapo">Rehaussement de cils, une réalisation présentée par l'institut.<span class="avec-js"> Faites glisser pour comparer.</span></p>
+    <div class="act"><a class="btn" data-q href="https://www.planity.com/cinq-beautes-37250-veigne">Réserver</a></div></div>
+  <div class="ba"><div><img src="img/rehaussement-cils-naturel-1920.webp" alt="Avant le rehaussement de cils"></div><div class="ap"><img src="img/rehaussement-cils-naturel-1920.webp" alt="Après le rehaussement de cils"></div>
+    <input type="range" id="curseur" min="0" max="100" value="50" aria-label="Comparer avant et après"><b></b><span class="g">Avant</span><span class="d">Après</span></div>
+</div></section>
+
+<dialog id="trouver" aria-labelledby="t-t">
+  <form id="filtre"><h2 id="t-t">Réserver</h2>
+    <fieldset><legend>De quoi avez-vous envie ?</legend><div class="choix" id="envies"></div></fieldset>
+    <fieldset><legend>Combien de temps avez-vous ?</legend><div class="choix"><label><input type="radio" name="m" value="30" checked><span>30 min</span></label><label><input type="radio" name="m" value="60"><span>1 heure</span></label><label><input type="radio" name="m" value=""><span>J'ai le temps</span></label></div></fieldset>
+    <fieldset><legend>Quel est votre budget ?</legend><div class="choix"><label><input type="radio" name="p" value="50" checked><span>50 €</span></label><label><input type="radio" name="p" value="80"><span>80 €</span></label><label><input type="radio" name="p" value=""><span>Peu importe</span></label></div></fieldset>
+  </form>
+  <div class="res"><p id="nb" role="status"></p><ul class="soins" id="resultats"></ul></div>
+  <button class="btn" id="t-suite"></button>
+  <div class="act"><a class="btn sec" href="https://www.planity.com/cinq-beautes-37250-veigne">Aller directement sur Planity</a><button class="btn sec" id="t-retour"></button></div></dialog>
+
+<section id="offrir" class="bande avec-js"><div class="in deux inv">
+  <div class="carte" id="carte" aria-hidden="true"><div class="c-txt"><span class="pour" id="c-pour"></span><strong id="c-montant"></strong><span class="de" id="c-de"></span></div><div class="ph cinq" data-v="cinq"><img src="img/brand-still-life-2026-828.webp" alt=""></div><div class="ph portrait" data-v="portrait"><img src="img/brand-portrait-2026-828.webp" alt=""></div><div class="ph m" data-v="m"><img src="img/manucure-details-828.webp" alt=""></div></div>
+  <form id="cadeau"><h2>La carte <em>cadeau</em></h2><div class="champs">
+    <label class="t">Pour qui ?<input type="text" id="pour" maxlength="24" autocomplete="off" value="Maman"></label>
+    <label class="t">De la part de<input type="text" id="de" maxlength="24" autocomplete="off" value="Julie"></label>
+    <label class="t">Montant en euros<input type="number" id="montant" min="10" max="999" step="1" inputmode="numeric" value="80" required></label>
+    <fieldset style="margin-top:8px"><legend>Visuel</legend><div class="choix"><label><input type="radio" name="c" value="cinq" checked><span>Le 5</span></label><label><input type="radio" name="c" value="portrait"><span>Portrait</span></label><label><input type="radio" name="c" value="m"><span>Manucure</span></label></div></fieldset>
+    <button class="btn">Demander cette carte</button></div></form>
+</div></section>
+
+<section id="institut" class="bande"><div class="in">
+  <div><blockquote>« J'aime créer des moments où l'on se sent <em>belle, détendue et en confiance.</em> »<cite>Océane, esthéticienne à l'institut</cite></blockquote>
+    <p class="avis"><b>4,9</b><span>sur 5, d'après 123 avis sur <a href="https://www.planity.com/cinq-beautes-37250-veigne">Planity</a>, relevés le 25 décembre 2026.</span></p></div>
+</div></section>
+
+<section id="venir" class="bande"><div class="in deux" style="align-items:start">
+  <div><h2>Venir <em>à l'institut</em></h2><p class="chapo">Mail Les Gués, rue des Épinettes<br>37250 Veigné</p><span class="etat avec-js" id="etat"></span></div>
+  <div><dl><div><dt>Du lundi au samedi</dt><dd>9 h 30 à 19 h 30</dd></div><div><dt>Dimanche</dt><dd>Fermé</dd></div><div><dt>Téléphone</dt><dd><a href="tel:+33247432765">02 47 43 27 65</a></dd></div></dl>
+  <div class="act"><a class="btn" data-q href="https://www.planity.com/cinq-beautes-37250-veigne">Réserver</a><a class="btn sec" href="tel:+33247432765">Appeler</a><a class="btn sec" href="https://www.google.com/maps?daddr=47.305179,0.715356">Itinéraire</a></div></div>
+</div></section>
+</main>
+<footer><span>Cinq Beautés</span><a href="https://www.instagram.com/5beautes/">Instagram</a><a href="https://www.facebook.com/5beautes/">Facebook</a><a href="https://www.planity.com/cinq-beautes-37250-veigne">Planity</a></footer>
+
+<div class="panier" id="panier" hidden><p role="status"><strong id="b-prix"></strong><span id="b-det"></span></p><button class="btn" id="voir">Ma visite</button></div>
+<dialog id="visite" aria-labelledby="v-t"><h2 id="v-t">Ma visite</h2><ul class="soins" id="v-liste"></ul><p class="tot"><span id="v-duree"></span><span id="v-prix"></span></p><p id="v-note"></p>
+  <div class="act"><a class="btn" href="https://www.planity.com/cinq-beautes-37250-veigne">Choisir mon créneau sur Planity</a><a class="btn sec" id="v-mail">Envoyer ma liste à l'institut</a><button class="btn sec" id="fermer">Continuer à choisir</button></div></dialog>
+
+<script>{
+const $=i=>document.getElementById(i),MAIL='sobeauty37@icloud.com',calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const duree=m=>m<60?m+' min':Math.floor(m/60)+' h'+(m%60?' '+m%60:'');
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const univers=[...document.querySelectorAll('.univers article')],choisis=new Set();
+const soins=univers.flatMap(a=>[...a.querySelectorAll('li')].map(li=>({li,u:a.id,nom:li.textContent.trim(),m:+li.dataset.m||0,p:+li.dataset.p||0,t:li.dataset.t})));
+
+function remplir(li,s){
+  li.textContent='';const n=el('span','n',s.nom);n.append(el('small','',s.t||duree(s.m)));
+  const b=el('button','plus');b.type='button';b.dataset.i=soins.indexOf(s);b.setAttribute('aria-label','Ajouter '+s.nom);b.setAttribute('aria-pressed',choisis.has(s));
+  li.append(n,el('b','',s.p?s.p+' €':'Bilan'),b);return li}
+soins.forEach(s=>remplir(s.li,s));
+
+// Total : les soins sans tarif ou sans durée sont signalés, jamais comptés pour zéro en silence.
+function total(l){return{p:l.reduce((a,s)=>a+s.p,0),m:l.reduce((a,s)=>a+s.m,0),bilan:l.filter(s=>!s.p).length,sansDuree:l.filter(s=>!s.m).length}}
+{const t=total([{p:50,m:25},{p:0,m:0},{p:360,m:0}]);console.assert(t.p===410&&t.m===25&&t.bilan===1&&t.sansDuree===2&&duree(75)==='1 h 15'&&duree(60)==='1 h','calcul de la visite')}
+
+let vu=0;
+function defile(n){const de=vu,t0=performance.now();vu=n;const pas=t=>{if(vu!==n)return;const k=Math.min(1,(t-t0)/420);$('b-prix').textContent=Math.round(de+(n-de)*(1-(1-k)**3))+' €';if(k<1)requestAnimationFrame(pas)};requestAnimationFrame(pas)}
+function maj(){
+  const l=[...choisis],t=total(l),prix=t.p?t.p+' €':'Sur bilan',d=t.m?duree(t.m):'Durée à préciser';
+  document.querySelectorAll('.plus').forEach(b=>b.setAttribute('aria-pressed',choisis.has(soins[b.dataset.i])));
+  $('panier').hidden=!l.length;if(t.p&&!calme)defile(t.p);else{vu=t.p;$('b-prix').textContent=prix}$('b-det').textContent=l.length+(l.length>1?' soins, ':' soin, ')+(t.m?d:d.toLowerCase());
+  $('v-duree').textContent=d;$('v-prix').textContent=prix;
+  $('v-note').textContent=t.bilan||t.sansDuree?'Hors durée ou tarif des soins sur diagnostic et des forfaits, à voir avec l\'institut.':'';
+  $('v-mail').href=`mailto:${MAIL}?subject=${encodeURIComponent('Demande de rendez-vous')}&body=${encodeURIComponent('Bonjour,\n\nJe souhaite réserver :\n'+l.map(s=>`- ${s.nom} (${s.t||duree(s.m)}${s.p?', '+s.p+' €':''})`).join('\n')+`\n\nTotal indicatif : ${prix}, ${d}\n\nMes disponibilités : \n\nMerci`)}`;
+  if(!l.length&&$('visite').open)$('visite').close()}
+document.addEventListener('click',e=>{const b=e.target.closest('.plus');if(!b)return;const s=soins[b.dataset.i];choisis.has(s)?choisis.delete(s):choisis.add(s);maj()});
+$('voir').onclick=()=>{$('v-liste').replaceChildren(...[...choisis].map(s=>remplir(el('li'),s)));$('visite').showModal()};
+$('fermer').onclick=()=>$('visite').close();$('visite').onclick=e=>{if(e.target===$('visite'))$('visite').close()};
+
+const radio=(n,v,x)=>{const l=el('label'),i=el('input');i.type='radio';i.name=n;i.value=v;l.append(i,el('span','',x));return l};
+$('envies').append(radio('u','','Tout'),...univers.map(a=>radio('u',a.id,a.querySelector('h3').textContent)));
+$('envies').querySelector('input').checked=true;
+function chercher(){
+  const f=new FormData($('filtre')),u=f.get('u'),m=+f.get('m'),p=+f.get('p');
+  const r=soins.filter(s=>(!u||s.u===u)&&(!m||s.m&&s.m<=m)&&(!p||s.p&&s.p<=p));
+  $('nb').textContent=r.length?r.length+(r.length>1?' soins pour vous':' soin pour vous'):'Aucun soin. Essayez avec plus de temps ou de budget.';
+  $('resultats').replaceChildren(...r.map(s=>remplir(el('li'),s)))}
+$('filtre').oninput=chercher;chercher();
+
+function carte(){
+  const de=$('de').value.trim();$('c-pour').textContent='Pour '+($('pour').value.trim()||'vous');$('c-montant').textContent=($('montant').value||'0')+' €';
+  $('c-de').textContent=(de?'De la part de '+de+'. ':'')+'Cinq Beautés, Veigné';const v=new FormData($('cadeau')).get('c');document.querySelectorAll('#carte .ph').forEach(e=>e.hidden=e.dataset.v!==v)}
+$('cadeau').oninput=carte;carte();
+$('cadeau').onsubmit=e=>{e.preventDefault();location.href=`mailto:${MAIL}?subject=${encodeURIComponent('Carte cadeau de '+$('montant').value+' €')}&body=${encodeURIComponent(`Bonjour,\n\nJe souhaite offrir une carte cadeau de ${$('montant').value} €.\nPour : ${$('pour').value}\nDe la part de : ${$('de').value}\n\nMerci`)}`};
+
+// shortcut: seuls les jours fériés à date fixe sont connus, ajouter Pâques, Ascension et Pentecôte à la vraie mise en ligne.
+const FERIES=['01-01','05-01','05-08','07-14','08-15','11-01','11-11','12-25'];
+function etat(d){
+  const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d).map(x=>[x.type,x.value]));
+  if(FERIES.includes(p.month+'-'+p.day))return'Jour férié : appelez avant de venir';
+  const h=+p.hour*60+ +p.minute;if(p.weekday==='Sun')return'Fermé, ouvre lundi à 9 h 30';
+  return h<570?'Fermé, ouvre à 9 h 30':h<1170?'Ouvert jusqu\'à 19 h 30':p.weekday==='Sat'?'Fermé, ouvre lundi à 9 h 30':'Fermé, ouvre demain à 9 h 30'}
+console.assert(etat(new Date('2026-12-25T10:00Z')).startsWith('Jour')&&etat(new Date('2026-12-28T10:00Z')).startsWith('Ouvert')&&etat(new Date('2026-12-26T19:00Z')).includes('lundi')&&etat(new Date('2026-12-28T08:00Z')).endsWith('à 9 h 30'),'horaires');
+$('etat').textContent=etat(new Date());
+
+// Un volet ouvre son univers ; sans JavaScript, le lien descend simplement à la liste.
+const volets=[...document.querySelectorAll('.volets a')];
+function ouvrir(id){volets.forEach(v=>{const o=v.hash==='#'+id;v.classList.toggle('on',o);v.setAttribute('aria-current',o)});univers.forEach(a=>a.classList.toggle('on',a.id===id))}
+volets.forEach(v=>v.addEventListener('click',e=>{e.preventDefault();ouvrir(v.hash.slice(1))}));
+ouvrir(univers.some(a=>'#'+a.id===location.hash)?location.hash.slice(1):'visage');
+
+const ba=$('curseur').parentElement,poser=v=>{v=Math.max(0,Math.min(100,v));ba.classList.add('touche');$('curseur').value=v;ba.style.setProperty('--x',v+'%')};
+const suivre=e=>{const b=ba.getBoundingClientRect();poser((e.clientX-b.left)/b.width*100)};
+$('curseur').oninput=e=>poser(+e.target.value);
+ba.onpointerdown=e=>{ba.setPointerCapture(e.pointerId);suivre(e)};ba.onpointermove=e=>{if(ba.hasPointerCapture(e.pointerId))suivre(e)};
+
+// « Réserver » ouvre les questions, puis les soins, puis Planity. Sans JavaScript, le lien va droit sur Planity.
+const q=$('trouver'),enListe=()=>q.classList.contains('liste');
+function pied(){const n=choisis.size,k=$('resultats').children.length,l=enListe(),s=$('t-suite');
+  s.textContent=l?'Continuer avec '+n+(n>1?' soins':' soin'):k>1?'Voir mes '+k+' soins':k?'Voir mon soin':'Aucun soin, changez un choix';
+  s.hidden=l&&!n;s.disabled=!l&&!k;$('t-retour').textContent=l?'Modifier mes réponses':'Fermer'}
+document.querySelectorAll('[data-q]').forEach(a=>a.onclick=e=>{e.preventDefault();q.classList.remove('liste');pied();q.showModal()});
+$('t-suite').onclick=()=>{if(enListe()){q.close();$('voir').click()}else{q.classList.add('liste');q.scrollTop=0}};
+$('t-retour').onclick=()=>enListe()?q.classList.remove('liste'):q.close();
+$('filtre').addEventListener('input',pied);document.addEventListener('click',pied);
+}</script>
+</body>
+</html>
