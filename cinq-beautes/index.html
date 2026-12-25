@@ -41,7 +41,7 @@ em{font-style:italic}
 .portrait img{width:max(131cqw,108cqh);transform:translate(-54%,-42%)}
 .q1 img{width:max(204cqw,306cqh);transform:translate(-25%,-25%)}.q2 img{width:max(204cqw,306cqh);transform:translate(-75%,-25%)}
 .q3 img{width:max(204cqw,306cqh);transform:translate(-25%,-75%)}.q4 img{width:max(204cqw,306cqh);transform:translate(-75%,-75%)}
-.volets img,.carte .q3 img{filter:saturate(.88) hue-rotate(-10deg) brightness(1.07)}.volets .jambes img{filter:sepia(.18) hue-rotate(-12deg) saturate(1.45) brightness(1.06)}
+.volets img{filter:saturate(.88) hue-rotate(-10deg) brightness(1.07)}.volets .jambes img{filter:sepia(.18) hue-rotate(-12deg) saturate(1.45) brightness(1.06)}
 .jambes img{width:max(118cqw,177cqh);transform:translate(-46%,-46%)}.volets .ph img{transition:transform .8s}
 .cinq img{transform-origin:50% 50%;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
 
@@ -106,10 +106,10 @@ fieldset{border:0;padding:0;margin-top:34px}legend{padding:0 0 13px;font-weight:
 .carte{position:relative;overflow:hidden;border-radius:clamp(21px,2.4vw,34px);aspect-ratio:1.618;background:var(--vin);color:#fff;box-shadow:0 21px 34px -21px rgb(80 8 40/.6)}
 .carte .ph{position:absolute;inset:0 0 0 38.2%;background:none;--f:linear-gradient(90deg,transparent,rgb(0 0 0/.06) 12%,rgb(0 0 0/.24) 24%,rgb(0 0 0/.55) 37%,rgb(0 0 0/.84) 50%,#000 64%);-webkit-mask:var(--f);mask:var(--f)}
 .carte .c-txt{position:relative;z-index:1;height:100%;max-width:62%;padding:clamp(21px,3.4vw,34px);display:flex;flex-direction:column;justify-content:space-between}
-.carte strong{font:400 clamp(44px,6.4vw,89px)/1 var(--titre)}.carte .de{margin-top:8px}.carte .cinq img{object-fit:contain;object-position:100% 50%}.carte .pour{font:italic 400 clamp(19px,2.4vw,30px)/1.1 var(--titre);overflow-wrap:anywhere}.carte .c-logo{width:clamp(118px,38%,165px);height:auto;filter:brightness(0) invert(1)}.carte strong{order:-1;margin:auto 0}.carte .c-logo{order:-2}.carte .portrait,.carte .cinq{--f:linear-gradient(90deg,transparent 27%,rgb(0 0 0/.1) 32%,rgb(0 0 0/.35) 38%,rgb(0 0 0/.68) 44%,rgb(0 0 0/.92) 50%,#000 55%)}.carte .portrait img{transform:translate(-33.6%,-42%)}.carte .de{font-size:clamp(14px,1.3vw,17px);line-height:1.35;overflow-wrap:anywhere}
+.carte strong{font:400 clamp(44px,6.4vw,89px)/1 var(--titre)}.carte .de{margin-top:8px}.carte .cinq img{object-fit:contain;object-position:100% 50%}.carte .pour{font:italic 400 clamp(19px,2.4vw,30px)/1.1 var(--titre);overflow-wrap:anywhere}.carte .c-logo{width:clamp(118px,38%,165px);height:auto;filter:brightness(0) invert(1)}.carte strong{order:-1;margin:auto 0}.carte .c-logo{order:-2}.carte .cinq{--f:linear-gradient(90deg,transparent 27%,rgb(0 0 0/.1) 32%,rgb(0 0 0/.35) 38%,rgb(0 0 0/.68) 44%,rgb(0 0 0/.92) 50%,#000 55%)}.carte .de{font-size:clamp(14px,1.3vw,17px);line-height:1.35;overflow-wrap:anywhere}
 .champs{display:grid;gap:21px;margin-top:34px}.champs label.t,.champs legend{font-weight:400;font-size:15px;color:var(--gris)}.champs label.t{display:grid;gap:0}
 .champs input:not([type=radio]){width:100%;min-height:52px;border:0;border-bottom:1px solid var(--encre);border-radius:0;background:none;font-size:21px;color:var(--encre);padding:0}
-.champs input:not([type=radio]):focus{outline:0;border-bottom-width:3px}
+.champs select{width:100%;min-height:52px;border:0;border-bottom:1px solid var(--encre);border-radius:0;padding:0 21px 0 0;font:inherit;font-size:21px;color:var(--encre);-webkit-appearance:none;appearance:none;text-overflow:ellipsis;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8' fill='none' stroke='%231d1016'%3E%3Cpath d='M1 1l6 6 6-6'/%3E%3C/svg%3E") no-repeat 100% 50%}.champs select:focus{outline:0;border-bottom-width:3px}@media(max-width:1023px){.carte .c-txt .pour{font-size:17px}.carte .c-txt .de{margin-top:3px}}.carte.soin strong{font-size:clamp(22px,calc(4.2vw - 10px),48px);line-height:1.05;text-wrap:balance;overflow-wrap:anywhere}@media(max-width:374px){.carte strong{font-size:36px}.carte.soin strong{font-size:18px}}.champs input:not([type=radio]):focus{outline:0;border-bottom-width:3px}
 .champs .btn{margin-top:8px}
 
 .note5{position:relative;overflow:hidden;background:var(--encre);display:grid;align-items:center;min-height:min(calc(100svh - 156px),801px);padding:89px var(--bord)}
@@ -236,12 +236,13 @@ dialog h2{font-size:44px;line-height:1.04;font-style:italic;margin-bottom:13px}d
   <div class="act"><a class="btn sec" href="https://www.planity.com/cinq-beautes-37250-veigne">Aller directement sur Planity</a><button class="lien" id="t-retour"></button></div></dialog>
 
 <section id="offrir" class="bande avec-js"><div class="in deux inv">
-  <div class="carte" id="carte" aria-hidden="true"><div class="c-txt"><img class="c-logo" src="img/logo.svg" alt="" width="165" height="50"><span class="pour" id="c-pour"></span><strong id="c-montant"></strong><span class="de" id="c-de"></span></div><div class="ph cinq" data-v="cinq"><img src="img/brand-still-life-2026-1920.webp" alt=""></div><div class="ph q3" data-v="q3"><img src="img/soins-1200.webp" alt=""></div><div class="ph portrait" data-v="portrait"><img src="img/brand-portrait-2026-828.webp" alt=""></div></div>
+  <div class="carte" id="carte" aria-hidden="true"><div class="c-txt"><img class="c-logo" src="img/logo.svg" alt="" width="165" height="50"><span class="pour" id="c-pour"></span><strong id="c-montant"></strong><span class="de" id="c-de"></span></div><div class="ph cinq"><img src="img/brand-still-life-2026-1920.webp" alt=""></div></div>
   <form id="cadeau"><h2>La carte <em>cadeau</em></h2><div class="champs">
     <label class="t">Pour qui ?<input type="text" id="pour" maxlength="24" autocomplete="off" value="Maman"></label>
     <label class="t">De la part de<input type="text" id="de" maxlength="24" autocomplete="off" value="Julie"></label>
-    <label class="t">Montant en euros<input type="number" id="montant" min="10" max="999" step="1" inputmode="numeric" value="80" required></label>
-    <fieldset style="margin-top:8px"><legend>Visuel</legend><div class="choix"><label><input type="radio" name="c" value="cinq" checked><span>Le 5</span></label><label><input type="radio" name="c" value="q3"><span>Manucure</span></label><label><input type="radio" name="c" value="portrait"><span>Portrait</span></label></div></fieldset>
+    <fieldset style="margin-top:8px"><legend>À offrir</legend><div class="choix"><label><input type="radio" name="o" value="montant" checked><span>Un montant</span></label><label><input type="radio" name="o" value="soin"><span>Un soin</span></label></div></fieldset>
+    <label class="t" id="l-montant">Montant en euros<input type="number" id="montant" min="10" max="999" step="1" inputmode="numeric" value="80" required></label>
+    <label class="t" id="l-soin" hidden>Quel soin ?<select id="soin"></select></label>
     <button class="btn">Demander cette carte</button></div></form>
 </div></section>
 
@@ -301,11 +302,13 @@ function chercher(){
   $('resultats').replaceChildren(...r.map(s=>remplir(el('li'),s)))}
 $('filtre').oninput=chercher;chercher();
 
+const offre=()=>new FormData($('cadeau')).get('o')==='soin'?soins[+$('soin').value]:null,cadeau=()=>{const o=offre();return o?o.nom+' ('+o.p+' €)':$('montant').value+' €'};
 function carte(){
   const de=$('de').value.trim();$('c-pour').textContent='Pour '+($('pour').value.trim()||'vous');$('c-montant').textContent=($('montant').value||'0')+' €';
-  $('c-de').textContent=de?'De la part de '+de:'';const v=new FormData($('cadeau')).get('c');document.querySelectorAll('#carte .ph').forEach(e=>e.hidden=e.dataset.v!==v)}
+  $('c-de').textContent=de?'De la part de '+de:'';const o=offre();$('carte').classList.toggle('soin',!!o);$('l-montant').hidden=$('montant').disabled=!!o;$('l-soin').hidden=!o;if(o)$('c-montant').textContent=o.nom}
+univers.forEach(a=>{const g=el('optgroup');g.label=a.querySelector('h3').textContent;soins.forEach((s,i)=>{if(s.u===a.id&&s.p){const x=el('option','',s.nom+', '+s.p+' €');x.value=i;g.append(x)}});$('soin').append(g)});
 $('cadeau').oninput=carte;carte();
-$('cadeau').onsubmit=e=>{e.preventDefault();location.href=`mailto:${MAIL}?subject=${encodeURIComponent('Carte cadeau de '+$('montant').value+' €')}&body=${encodeURIComponent(`Bonjour,\n\nJe souhaite offrir une carte cadeau de ${$('montant').value} €.\nPour : ${$('pour').value}\nDe la part de : ${$('de').value}\n\nMerci`)}`};
+$('cadeau').onsubmit=e=>{e.preventDefault();location.href=`mailto:${MAIL}?subject=${encodeURIComponent('Carte cadeau : '+cadeau())}&body=${encodeURIComponent(`Bonjour,\n\nJe souhaite offrir une carte cadeau : ${cadeau()}.\nPour : ${$('pour').value}\nDe la part de : ${$('de').value}\n\nMerci`)}`};
 
 // shortcut: seuls les jours fériés à date fixe sont connus, ajouter Pâques, Ascension et Pentecôte à la vraie mise en ligne.
 const FERIES=['01-01','05-01','05-08','07-14','08-15','11-01','11-11','12-25'];
